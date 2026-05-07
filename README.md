@@ -4,6 +4,7 @@
 
 https://nano5.notion.site/Flet-34fdaf211d428077aec0f5d2cff2c1a9?source=copy_link
 
+<img width="1434" height="657" alt="스크린샷 2026-05-07 오후 3 47 46" src="https://github.com/user-attachments/assets/7f419898-bb57-4a12-9b5f-a1a2483ee317" />
 
 ---
 
